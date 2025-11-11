@@ -1,0 +1,126 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: auto;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 0;
+}
+.section {
+  animation: none;
+  background: rgba(255, 255, 255, 1);
+  height: auto;
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  flex-direction: column;
+  row-gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px 208px;
+}
+.container6 {
+  animation: none;
+  height: 160px;
+  display: block;
+  position: relative;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+.trustedBy {
+  animation: none;
+  position: absolute;
+  top: 15px;
+  left: 440px;
+  width: 160px;
+  height: 50px;
+  transform: translate(0.20001220703125px, 0px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.text {
+  animation: none;
+  display: block;
+  font-size: 32px;
+  text-align: center;
+  font-family: "Saira", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 32px;
+  color: rgba(0, 0, 0, 1);
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting.png") 0px 0px / 87px 31px no-repeat;
+  transform: translate(-0.1699981689453125px, -0.5px);
+  width: 87px;
+  height: 31px;
+  display: block;
+  position: absolute;
+  top: 97px;
+  left: 42px;
+  overflow: hidden;
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting2 {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting2.png") 0px 0px / 72px 32px no-repeat;
+  transform: translate(-0.01953125px, 0px);
+  width: 72px;
+  height: 32px;
+  display: block;
+  position: absolute;
+  top: 96px;
+  left: 220px;
+  overflow: hidden;
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting3 {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting3.png") 0px 0px / 84px 24px no-repeat;
+  transform: translate(-0.339996337890625px, 0px);
+  width: 84px;
+  height: 24px;
+  display: block;
+  position: absolute;
+  top: 100px;
+  left: 385px;
+  overflow: hidden;
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting4 {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting4.png") 0px 0px / 104px 26px no-repeat;
+  transform: translate(0.33001708984375px, 0px);
+  width: 104px;
+  height: 26px;
+  display: block;
+  position: absolute;
+  top: 99px;
+  left: 545px;
+  overflow: hidden;
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting5 {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting5.png") 0px 0px / 75px 32px no-repeat;
+  transform: translate(0.48046875px, 0px);
+  width: 75px;
+  height: 32px;
+  display: block;
+  position: absolute;
+  top: 96px;
+  left: 730px;
+  overflow: hidden;
+}
+.pictureManufacturingPartnerNetworkFor3DPrinting6 {
+  animation: none;
+  background: url("/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting6.png") 0px 0px / 78px 30px no-repeat;
+  transform: translate(-0.34002685546875px, 0px);
+  width: 78px;
+  height: 30px;
+  display: block;
+  position: absolute;
+  top: 97px;
+  left: 900px;
+  overflow: hidden;
+}
