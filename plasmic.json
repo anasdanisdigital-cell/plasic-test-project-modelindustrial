@@ -1,0 +1,2217 @@
+{
+  "platform": "nextjs",
+  "code": {
+    "lang": "js",
+    "scheme": "blackbox",
+    "reactRuntime": "classic"
+  },
+  "style": {
+    "scheme": "css-modules",
+    "defaultStyleCssFilePath": "plasmic/plasmic__default_style.module.css"
+  },
+  "images": {
+    "scheme": "public-files",
+    "publicDir": "../public",
+    "publicUrlPrefix": "/"
+  },
+  "tokens": {
+    "scheme": "theo",
+    "tokensFilePath": "plasmic-tokens.theo.json"
+  },
+  "srcDir": "components",
+  "defaultPlasmicDir": "./plasmic",
+  "projects": [
+    {
+      "projectId": "gmeH6XgPaBtkt51HunAo4g",
+      "projectApiToken": "LBbn8U2dmbpX9oeuRsYNyEKki39EXydGQgs9vBvR5sLHfGEZsK4owvOj7Q7SnflW4ASIEdLFAeeoxGxXZ8dJtA",
+      "projectName": "react-aria",
+      "version": ">0.0.0",
+      "cssFilePath": "plasmic/react_aria/plasmic.module.css",
+      "components": [],
+      "icons": [],
+      "images": [],
+      "indirect": true,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/react_aria/PlasmicStyleTokensProvider.jsx",
+      "projectModuleFilePath": "plasmic/react_aria/plasmic.jsx",
+      "codeComponents": [
+        {
+          "id": "QswWn7k1U7ET",
+          "name": "BaseSelect",
+          "displayName": "plasmic-react-aria-select",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSelect"
+        },
+        {
+          "id": "XEco5EOfFG7-",
+          "name": "BaseSelectValue",
+          "displayName": "plasmic-react-aria-select-value",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSelect"
+        },
+        {
+          "id": "YsCvUUXRgPKy",
+          "name": "BaseComboBox",
+          "displayName": "plasmic-react-aria-combobox",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerComboBox"
+        },
+        {
+          "id": "HvUCgqiPzPEX",
+          "name": "BaseButton",
+          "displayName": "plasmic-react-aria-button",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerButton"
+        },
+        {
+          "id": "me7KTdO_KIkf",
+          "name": "BaseLabel",
+          "displayName": "plasmic-react-aria-label",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerLabel"
+        },
+        {
+          "id": "4sLOTHHFrzj2",
+          "name": "BaseListBox",
+          "displayName": "plasmic-react-aria-listbox",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerListBox",
+          "helper": {
+            "name": "listboxHelpers",
+            "importPath": "@plasmicpkgs/react-aria/skinny/registerListBox"
+          }
+        },
+        {
+          "id": "PoAYkttnnKt8",
+          "name": "BaseListBoxItem",
+          "displayName": "plasmic-react-aria-listbox-item",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerListBoxItem"
+        },
+        {
+          "id": "zIp51FL8KHRa",
+          "name": "BasePopover",
+          "displayName": "plasmic-react-aria-popover",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerPopover"
+        },
+        {
+          "id": "P1zT4UvhSciD",
+          "name": "BaseInput",
+          "displayName": "plasmic-react-aria-input",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerInput",
+          "helper": {
+            "name": "inputHelpers",
+            "importPath": "@plasmicpkgs/react-aria/skinny/registerInput"
+          }
+        },
+        {
+          "id": "IRebgwZ5KOxr",
+          "name": "BaseSwitch",
+          "displayName": "plasmic-react-aria-switch",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSwitch"
+        },
+        {
+          "id": "t7JSdrAmVPUA",
+          "name": "BaseCheckbox",
+          "displayName": "plasmic-react-aria-checkbox",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerCheckbox"
+        },
+        {
+          "id": "J6dFzk9sLhiL",
+          "name": "BaseCheckboxGroup",
+          "displayName": "plasmic-react-aria-checkboxGroup",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerCheckboxGroup"
+        },
+        {
+          "id": "YiLyhyFTHV9y",
+          "name": "BaseRadioGroup",
+          "displayName": "plasmic-react-aria-radioGroup",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerRadioGroup"
+        },
+        {
+          "id": "L01PBsCNswpe",
+          "name": "BaseRadio",
+          "displayName": "plasmic-react-aria-radioGroup-radio",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerRadio"
+        },
+        {
+          "id": "rMswhyNZvi7B",
+          "name": "BaseTextField",
+          "displayName": "plasmic-react-aria-textField",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerTextField"
+        },
+        {
+          "id": "sHCwEg6H_Y31",
+          "name": "BaseModal",
+          "displayName": "plasmic-react-aria-modal",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerModal"
+        },
+        {
+          "id": "_Qjx-IzfLF6l",
+          "name": "BaseTooltip",
+          "displayName": "plasmic-react-aria-tooltip",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerTooltip"
+        },
+        {
+          "id": "kp28MgccfwlQ",
+          "name": "BaseDialogTrigger",
+          "displayName": "plasmic-react-aria-dialogTrigger",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerDialogTrigger"
+        },
+        {
+          "id": "51hRux-iu0RF",
+          "name": "BaseText",
+          "displayName": "plasmic-react-aria-text",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerText"
+        },
+        {
+          "id": "-_rmqfmyqbxd",
+          "name": "BaseText",
+          "displayName": "plasmic-react-aria-description",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerText"
+        },
+        {
+          "id": "iIIdXu16I-k-",
+          "name": "BaseSection",
+          "displayName": "plasmic-react-aria-listbox-section",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSection"
+        },
+        {
+          "id": "kv1js5i5hCxL",
+          "name": "BaseSlider",
+          "displayName": "plasmic-react-aria-slider",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSlider"
+        },
+        {
+          "id": "ZoPZHoboZWhP",
+          "name": "BaseSliderOutput",
+          "displayName": "plasmic-react-aria-slider-sliderOutput",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSliderOutput"
+        },
+        {
+          "id": "kiBpPWTzQmrA",
+          "name": "BaseSliderThumb",
+          "displayName": "plasmic-react-aria-slider-sliderThumb",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSliderThumb"
+        },
+        {
+          "id": "flW7Lvcc_jyV",
+          "name": "BaseSliderTrack",
+          "displayName": "plasmic-react-aria-slider-sliderTrack",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSliderTrack"
+        },
+        {
+          "id": "kbh41PnPdelo",
+          "name": "BaseSlider",
+          "displayName": "plasmic-react-aria-slider-range-slider",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerSlider"
+        },
+        {
+          "id": "FCiuD5hxcsIL",
+          "name": "BaseHeading",
+          "displayName": "plasmic-react-aria-heading",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerHeading"
+        },
+        {
+          "id": "z-WtOn_lG8-p",
+          "name": "BaseTextArea",
+          "displayName": "plasmic-react-aria-textarea",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerTextArea",
+          "helper": {
+            "name": "inputHelpers",
+            "importPath": "@plasmicpkgs/react-aria/skinny/registerTextArea"
+          }
+        },
+        {
+          "id": "ve6CbDRk1Jw-",
+          "name": "BaseOverlayArrow",
+          "displayName": "plasmic-react-aria-overlayArrow",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerOverlayArrow"
+        },
+        {
+          "id": "xPmAZLS8Wf-7",
+          "name": "BaseDialog",
+          "displayName": "plasmic-react-aria-dialog",
+          "componentImportPath": "@plasmicpkgs/react-aria/skinny/registerDialog"
+        }
+      ],
+      "customFunctions": []
+    },
+    {
+      "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+      "projectApiToken": "3LTPgfRWC4DRqWQs7NHlGwX98qsvRjaBMyH2JFznaWYVqUCarxXbEYm5afFgum4H3NlztxTNdXOGbuIYSNoaA",
+      "projectName": "Blank website",
+      "version": "latest",
+      "cssFilePath": "plasmic/blank_website/plasmic.module.css",
+      "components": [
+        {
+          "id": "AzacgQbnTlhy",
+          "name": "Homepage",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicHomepage.jsx",
+          "importSpec": {
+            "modulePath": "../pages/index.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicHomepage.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/"
+        },
+        {
+          "id": "xki9DczmkyYG",
+          "name": "Hero",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicHero.jsx",
+          "importSpec": {
+            "modulePath": "Hero.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicHero.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "aLaJFxZ2x0_z",
+          "name": "Statsoverview",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicStatsoverview.jsx",
+          "importSpec": {
+            "modulePath": "Statsoverview.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicStatsoverview.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "t7-P7N2FSOif",
+          "name": "Brands",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicBrands.jsx",
+          "importSpec": {
+            "modulePath": "Brands.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicBrands.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "SObHYHlOJifP",
+          "name": "Button",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicButton.jsx",
+          "importSpec": {
+            "modulePath": "Button.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicButton.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "0rLFhJOKIoNA",
+          "name": "Cncmaterials",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicCncmaterials.jsx",
+          "importSpec": {
+            "modulePath": "Cncmaterials.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicCncmaterials.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        },
+        {
+          "id": "nL08gH3XCuXz",
+          "name": "Prototyping",
+          "type": "managed",
+          "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+          "renderModuleFilePath": "plasmic/blank_website/PlasmicPrototyping.jsx",
+          "importSpec": {
+            "modulePath": "Prototyping.jsx"
+          },
+          "cssFilePath": "plasmic/blank_website/PlasmicPrototyping.module.css",
+          "scheme": "blackbox",
+          "componentType": "component"
+        }
+      ],
+      "icons": [
+        {
+          "id": "254cvRls3JnQ",
+          "name": "图层1Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__图层1.jsx"
+        },
+        {
+          "id": "5GQCYYObsZ20",
+          "name": "GroupIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group.jsx"
+        },
+        {
+          "id": "QMxfbViZQGR4",
+          "name": "Group2Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group2.jsx"
+        },
+        {
+          "id": "uadp7wJ4_fV4",
+          "name": "图层2Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__图层2.jsx"
+        },
+        {
+          "id": "llCOoU5qEyz8",
+          "name": "SvgIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Svg.jsx"
+        },
+        {
+          "id": "SHj5skTeLNwh",
+          "name": "ProfileCircledSvgrepoComIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__ProfileCircledSvgrepoCom.jsx"
+        },
+        {
+          "id": "xj3I_t1LTfoJ",
+          "name": "Line1Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Line1.jsx"
+        },
+        {
+          "id": "B4WNWesK_F3b",
+          "name": "IconIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Icon.jsx"
+        },
+        {
+          "id": "WQU0DcWnfy1p",
+          "name": "Svg2Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Svg2.jsx"
+        },
+        {
+          "id": "jVA71QMrngNP",
+          "name": "VectorIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector.jsx"
+        },
+        {
+          "id": "zr2rHB5xIX6q",
+          "name": "Vector2Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector2.jsx"
+        },
+        {
+          "id": "mWNuuxuqy9q8",
+          "name": "Vector3Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector3.jsx"
+        },
+        {
+          "id": "XfVD7D1921uI",
+          "name": "Vector4Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector4.jsx"
+        },
+        {
+          "id": "xRj1Fm6kHBQ8",
+          "name": "Vector5Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector5.jsx"
+        },
+        {
+          "id": "hj20QpePJ8ik",
+          "name": "Vector6Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector6.jsx"
+        },
+        {
+          "id": "ayZicrExdAPu",
+          "name": "Vector7Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector7.jsx"
+        },
+        {
+          "id": "livQw9lc08yV",
+          "name": "Vector8Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector8.jsx"
+        },
+        {
+          "id": "k_4dY9IsUJMD",
+          "name": "Vector9Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector9.jsx"
+        },
+        {
+          "id": "MXNglKqE6Njy",
+          "name": "Vector10Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector10.jsx"
+        },
+        {
+          "id": "XURYXKOAYMv5",
+          "name": "Vector11Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector11.jsx"
+        },
+        {
+          "id": "2qbCdG6rgc62",
+          "name": "Vector12Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector12.jsx"
+        },
+        {
+          "id": "EemMWcuSRcu4",
+          "name": "Vector13Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector13.jsx"
+        },
+        {
+          "id": "lBgvho8g3Mkx",
+          "name": "Vector14Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector14.jsx"
+        },
+        {
+          "id": "UciBZ0wEThCW",
+          "name": "Vector15Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector15.jsx"
+        },
+        {
+          "id": "L64hIDsjF7hF",
+          "name": "Vector16Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector16.jsx"
+        },
+        {
+          "id": "uBojBtyAWnLw",
+          "name": "Vector17Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector17.jsx"
+        },
+        {
+          "id": "g6PdHLCcudoV",
+          "name": "Vector18Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector18.jsx"
+        },
+        {
+          "id": "8fw7HC85ZwpQ",
+          "name": "Vector19Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector19.jsx"
+        },
+        {
+          "id": "8sy8lXwqjWMd",
+          "name": "Group3Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group3.jsx"
+        },
+        {
+          "id": "Naz6brPCtL1n",
+          "name": "Vector20Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector20.jsx"
+        },
+        {
+          "id": "DV8nQhxiTxFt",
+          "name": "Vector21Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector21.jsx"
+        },
+        {
+          "id": "AwnUpNqnq_92",
+          "name": "Vector22Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector22.jsx"
+        },
+        {
+          "id": "fnabNAvP_APk",
+          "name": "Vector23Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector23.jsx"
+        },
+        {
+          "id": "qjtTLL_xaWVy",
+          "name": "Vector24Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector24.jsx"
+        },
+        {
+          "id": "CPXNlPaXz2XL",
+          "name": "Vector25Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector25.jsx"
+        },
+        {
+          "id": "H8CUt_UsCR7S",
+          "name": "Vector26Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector26.jsx"
+        },
+        {
+          "id": "m3LZltGP7dhe",
+          "name": "Vector27Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector27.jsx"
+        },
+        {
+          "id": "871wjx65IDBZ",
+          "name": "Vector28Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector28.jsx"
+        },
+        {
+          "id": "vDkg6ngyNzBk",
+          "name": "Vector29Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector29.jsx"
+        },
+        {
+          "id": "t49X5-7GoKCL",
+          "name": "Vector30Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector30.jsx"
+        },
+        {
+          "id": "ZJnV_Dv28sKt",
+          "name": "Vector31Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector31.jsx"
+        },
+        {
+          "id": "DQ7rHlJ42SlQ",
+          "name": "Vector32Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector32.jsx"
+        },
+        {
+          "id": "Iv1yd0WhND2J",
+          "name": "Vector33Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector33.jsx"
+        },
+        {
+          "id": "oJJK4eMinD3K",
+          "name": "Vector34Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector34.jsx"
+        },
+        {
+          "id": "HxBTILmOBaLX",
+          "name": "Vector35Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector35.jsx"
+        },
+        {
+          "id": "wO2X7DbeBD1P",
+          "name": "Vector36Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector36.jsx"
+        },
+        {
+          "id": "asoQhqubmgDs",
+          "name": "Vector37Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector37.jsx"
+        },
+        {
+          "id": "NVqVVehB5Meo",
+          "name": "Vector38Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector38.jsx"
+        },
+        {
+          "id": "sHuJHsNWPfdp",
+          "name": "Vector39Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector39.jsx"
+        },
+        {
+          "id": "kWelaz1QBDHk",
+          "name": "Vector40Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector40.jsx"
+        },
+        {
+          "id": "KEcpo8SvGkeZ",
+          "name": "Vector41Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector41.jsx"
+        },
+        {
+          "id": "LoKexL67txUE",
+          "name": "Vector42Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector42.jsx"
+        },
+        {
+          "id": "iHFugl-ssllI",
+          "name": "Vector43Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector43.jsx"
+        },
+        {
+          "id": "dl62gSqnYEsm",
+          "name": "Vector44Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector44.jsx"
+        },
+        {
+          "id": "-koQpdNIuJ0l",
+          "name": "Vector45Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector45.jsx"
+        },
+        {
+          "id": "qWn4xdiBI3T2",
+          "name": "Vector46Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector46.jsx"
+        },
+        {
+          "id": "MXUILuv7BKWc",
+          "name": "Vector47Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector47.jsx"
+        },
+        {
+          "id": "3CAGnlr9IJQV",
+          "name": "Vector48Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector48.jsx"
+        },
+        {
+          "id": "CRKaanniiO9-",
+          "name": "Vector49Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector49.jsx"
+        },
+        {
+          "id": "BWwh52YrtLiz",
+          "name": "Vector50Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector50.jsx"
+        },
+        {
+          "id": "pyfFqdU-gnIP",
+          "name": "Vector51Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector51.jsx"
+        },
+        {
+          "id": "GBHxxUCCtfMc",
+          "name": "Vector52Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector52.jsx"
+        },
+        {
+          "id": "Ay7zOwPkUcfC",
+          "name": "Vector53Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector53.jsx"
+        },
+        {
+          "id": "MU0sMQz5eSY0",
+          "name": "Vector54Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector54.jsx"
+        },
+        {
+          "id": "3uDaWBZmtyz_",
+          "name": "Vector55Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector55.jsx"
+        },
+        {
+          "id": "_tjQeD5q3CXA",
+          "name": "Vector56Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector56.jsx"
+        },
+        {
+          "id": "b4YhgRM2_xqA",
+          "name": "Vector57Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector57.jsx"
+        },
+        {
+          "id": "QKtrvpnW2V04",
+          "name": "Vector58Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector58.jsx"
+        },
+        {
+          "id": "VtkA9tiIcD1x",
+          "name": "Vector59Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector59.jsx"
+        },
+        {
+          "id": "jdSpr5UZKHTG",
+          "name": "Vector60Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector60.jsx"
+        },
+        {
+          "id": "0urY2rH0GBfq",
+          "name": "Vector61Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector61.jsx"
+        },
+        {
+          "id": "G6F0hpFy45Kb",
+          "name": "Group4Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group4.jsx"
+        },
+        {
+          "id": "ICvjPHavSdgM",
+          "name": "Vector62Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector62.jsx"
+        },
+        {
+          "id": "QVfCTR0YdZh0",
+          "name": "Vector63Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector63.jsx"
+        },
+        {
+          "id": "vv7TC9bxUVNJ",
+          "name": "Vector64Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector64.jsx"
+        },
+        {
+          "id": "g4Huc683GFch",
+          "name": "Vector65Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector65.jsx"
+        },
+        {
+          "id": "ydORa8bcAlyQ",
+          "name": "Group5Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group5.jsx"
+        },
+        {
+          "id": "xUPMtr8m7ExJ",
+          "name": "Vector66Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector66.jsx"
+        },
+        {
+          "id": "FRxk9Hd5_7dh",
+          "name": "Vector67Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector67.jsx"
+        },
+        {
+          "id": "v3EAVo9RRJvX",
+          "name": "Vector68Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector68.jsx"
+        },
+        {
+          "id": "7UwSwtV5gFrp",
+          "name": "Vector69Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector69.jsx"
+        },
+        {
+          "id": "kFq_3QE7zD_I",
+          "name": "Vector70Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector70.jsx"
+        },
+        {
+          "id": "kXW1mMhDTs39",
+          "name": "Vector71Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector71.jsx"
+        },
+        {
+          "id": "xXQZRPAlc3af",
+          "name": "Vector72Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector72.jsx"
+        },
+        {
+          "id": "eOZVVGlW-fr9",
+          "name": "Vector73Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector73.jsx"
+        },
+        {
+          "id": "IEu4_k_ln1bv",
+          "name": "Vector74Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector74.jsx"
+        },
+        {
+          "id": "l_xcfIokQ2GW",
+          "name": "Vector75Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector75.jsx"
+        },
+        {
+          "id": "yRONolxP8lit",
+          "name": "Vector76Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector76.jsx"
+        },
+        {
+          "id": "MlmbfkDVb9I2",
+          "name": "Vector77Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector77.jsx"
+        },
+        {
+          "id": "WPcwA_PwTQnu",
+          "name": "Vector78Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector78.jsx"
+        },
+        {
+          "id": "CpSrpZ1OVALF",
+          "name": "Vector79Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector79.jsx"
+        },
+        {
+          "id": "LXoK5Kt85cUm",
+          "name": "Vector80Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector80.jsx"
+        },
+        {
+          "id": "O11KIyHSdQTZ",
+          "name": "Vector81Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector81.jsx"
+        },
+        {
+          "id": "yk60vtCO1bM8",
+          "name": "Group7Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group7.jsx"
+        },
+        {
+          "id": "-W0_ihvNP5b9",
+          "name": "Group8Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group8.jsx"
+        },
+        {
+          "id": "1rnFe8NadtrS",
+          "name": "Vector82Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector82.jsx"
+        },
+        {
+          "id": "wbsPzKVAJlcv",
+          "name": "Group9Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group9.jsx"
+        },
+        {
+          "id": "jMhgdu8QBw4z",
+          "name": "Vector83Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector83.jsx"
+        },
+        {
+          "id": "eKeP3WpH00-G",
+          "name": "Vector84Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector84.jsx"
+        },
+        {
+          "id": "0tgxCkMjQYTe",
+          "name": "Group10Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group10.jsx"
+        },
+        {
+          "id": "EyuCQvinb9cS",
+          "name": "Vector85Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector85.jsx"
+        },
+        {
+          "id": "dgQ8KSQvHFbm",
+          "name": "Vector86Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector86.jsx"
+        },
+        {
+          "id": "T_cYQKSsi76c",
+          "name": "Vector87Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector87.jsx"
+        },
+        {
+          "id": "I1MGyiyfNwDd",
+          "name": "Vector88Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector88.jsx"
+        },
+        {
+          "id": "YKTQMFdzEl1u",
+          "name": "Vector89Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector89.jsx"
+        },
+        {
+          "id": "b-7PFdsfSGjd",
+          "name": "Vector90Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector90.jsx"
+        },
+        {
+          "id": "4z8CLvBkJihw",
+          "name": "Vector91Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector91.jsx"
+        },
+        {
+          "id": "SQyfGaf72DEG",
+          "name": "Vector92Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector92.jsx"
+        },
+        {
+          "id": "MmTgNXlE6Iar",
+          "name": "Vector93Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector93.jsx"
+        },
+        {
+          "id": "ClC10VSMp4DN",
+          "name": "Group11Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group11.jsx"
+        },
+        {
+          "id": "YdlBWW0sd7z3",
+          "name": "Vector94Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector94.jsx"
+        },
+        {
+          "id": "RVnJNvT27xTH",
+          "name": "Group12Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group12.jsx"
+        },
+        {
+          "id": "j-kTiUSe8Jg2",
+          "name": "Vector95Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector95.jsx"
+        },
+        {
+          "id": "sbaaT6BD3EMF",
+          "name": "Group13Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group13.jsx"
+        },
+        {
+          "id": "4ZuPPIv3N6J9",
+          "name": "Vector96Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector96.jsx"
+        },
+        {
+          "id": "JzMuFGQ0nzYL",
+          "name": "Group14Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group14.jsx"
+        },
+        {
+          "id": "Z-qaCD5srBR8",
+          "name": "Vector97Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector97.jsx"
+        },
+        {
+          "id": "7Amvx1HNDdyt",
+          "name": "Vector98Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector98.jsx"
+        },
+        {
+          "id": "wIwEwY15blEf",
+          "name": "Vector99Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector99.jsx"
+        },
+        {
+          "id": "DeoPgsdEi9IK",
+          "name": "Vector100Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector100.jsx"
+        },
+        {
+          "id": "lOl7hjJA-57b",
+          "name": "Vector101Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector101.jsx"
+        },
+        {
+          "id": "k28O-8AjOHHi",
+          "name": "Vector102Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector102.jsx"
+        },
+        {
+          "id": "UCmhCbVLkNGx",
+          "name": "Vector103Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector103.jsx"
+        },
+        {
+          "id": "iPKs10jpUAc0",
+          "name": "Vector104Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector104.jsx"
+        },
+        {
+          "id": "6IFYi9I2YBn4",
+          "name": "Group15Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group15.jsx"
+        },
+        {
+          "id": "0hq3evOwwCzz",
+          "name": "Group16Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group16.jsx"
+        },
+        {
+          "id": "wRWkhMhVzI1x",
+          "name": "Vector105Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector105.jsx"
+        },
+        {
+          "id": "GvEu-y2YShki",
+          "name": "Group17Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group17.jsx"
+        },
+        {
+          "id": "kz7i8YMNzYzj",
+          "name": "Vector106Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector106.jsx"
+        },
+        {
+          "id": "HTRMbPG3obdT",
+          "name": "Vector107Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector107.jsx"
+        },
+        {
+          "id": "jeCcHBYQ0kZY",
+          "name": "Vector108Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector108.jsx"
+        },
+        {
+          "id": "EDiplcv9DBSX",
+          "name": "Vector109Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector109.jsx"
+        },
+        {
+          "id": "C6s78LS4e4oV",
+          "name": "Group18Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Group18.jsx"
+        },
+        {
+          "id": "Xcu8C-oQT1I8",
+          "name": "Vector110Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector110.jsx"
+        },
+        {
+          "id": "wwv9au-Ao65f",
+          "name": "Vector111Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector111.jsx"
+        },
+        {
+          "id": "DGuwjhOkJqc-",
+          "name": "Vector112Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector112.jsx"
+        },
+        {
+          "id": "NdzxUq7kiNTa",
+          "name": "Vector113Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector113.jsx"
+        },
+        {
+          "id": "XWYn-ri3eoqV",
+          "name": "Vector148Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector148.jsx"
+        },
+        {
+          "id": "nVkoop2L3QFt",
+          "name": "Vector149Icon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Vector149.jsx"
+        },
+        {
+          "id": "p9ba9tDL2T4X",
+          "name": "CircleIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__Circle.jsx"
+        },
+        {
+          "id": "rCy9N6pq3Jf1",
+          "name": "ChevronDownIcon",
+          "moduleFilePath": "plasmic/blank_website/icons/PlasmicIcon__ChevronDown.jsx"
+        }
+      ],
+      "images": [
+        {
+          "id": "egokRbdRs6C3",
+          "name": "Background",
+          "filePath": "../public/plasmic/blank_website/images/background.jpg"
+        },
+        {
+          "id": "G_xLC7XX0H_M",
+          "name": "Picture → Manufacturing partner network for 3D printing",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting.png"
+        },
+        {
+          "id": "n6gYLKCe4zuP",
+          "name": "Picture → Manufacturing partner network for 3D printing 2",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting2.png"
+        },
+        {
+          "id": "jWnMLuFnDso0",
+          "name": "Picture → Manufacturing partner network for 3D printing 3",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting3.png"
+        },
+        {
+          "id": "YcGsAvJ1iBxm",
+          "name": "Picture → Manufacturing partner network for 3D printing 4",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting4.png"
+        },
+        {
+          "id": "isijZTwDcfip",
+          "name": "Picture → Manufacturing partner network for 3D printing 5",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting5.png"
+        },
+        {
+          "id": "Yu6kbjvrsstt",
+          "name": "Picture → Manufacturing partner network for 3D printing 6",
+          "filePath": "../public/plasmic/blank_website/images/pictureManufacturingPartnerNetworkFor3DPrinting6.png"
+        },
+        {
+          "id": "i_dCPENVTCZT",
+          "name": "Shipping & Delivery",
+          "filePath": "../public/plasmic/blank_website/images/shippingDelivery.png"
+        },
+        {
+          "id": "OLPWtNPV73jm",
+          "name": "image 1",
+          "filePath": "../public/plasmic/blank_website/images/image1.png"
+        },
+        {
+          "id": "qlFD_dJsYJFw",
+          "name": "image 2",
+          "filePath": "../public/plasmic/blank_website/images/image2.png"
+        },
+        {
+          "id": "i-Yjs4xoEjd3",
+          "name": "image 3",
+          "filePath": "../public/plasmic/blank_website/images/image3.png"
+        },
+        {
+          "id": "ZLiPYeAwDTkN",
+          "name": "home page 19",
+          "filePath": "../public/plasmic/blank_website/images/homePage19.png"
+        },
+        {
+          "id": "Hypzrww6UIhO",
+          "name": "home-page-20.png",
+          "filePath": "../public/plasmic/blank_website/images/homePage20Png.png"
+        },
+        {
+          "id": "qsd_4PY-NGlZ",
+          "name": "home-page-21-1024x280.png",
+          "filePath": "../public/plasmic/blank_website/images/homePage211024X280Png.png"
+        },
+        {
+          "id": "KpbNM9U1zu4X",
+          "name": "CNC Turning at Runsom",
+          "filePath": "../public/plasmic/blank_website/images/cncTurningAtRunsom.jpg"
+        },
+        {
+          "id": "DWht2rfKis08",
+          "name": "CNC Milling at Runsom",
+          "filePath": "../public/plasmic/blank_website/images/cncMillingAtRunsom.jpg"
+        },
+        {
+          "id": "0rBPZNgzA0Jg",
+          "name": "Rapid Prototyping at Runsom",
+          "filePath": "../public/plasmic/blank_website/images/rapidPrototypingAtRunsom.jpg"
+        },
+        {
+          "id": "GI3pq2TabKqS",
+          "name": "3D Printing at Runsom",
+          "filePath": "../public/plasmic/blank_website/images/_3DPrintingAtRunsom.png"
+        },
+        {
+          "id": "JO_2V7Jhm0OM",
+          "name": "Img",
+          "filePath": "../public/plasmic/blank_website/images/img.svg"
+        },
+        {
+          "id": "aJ-JSZz9uWWK",
+          "name": "ZkJFEkFLKBtrW1Av_feature-image-2.svg",
+          "filePath": "../public/plasmic/blank_website/images/zkJfEkFlkBtrW1AvFeatureImage2Svg.svg"
+        },
+        {
+          "id": "cfRoSETaGB-V",
+          "name": "Group 6",
+          "filePath": "../public/plasmic/blank_website/images/group6.svg"
+        },
+        {
+          "id": "-jf4yJqKU_Bv",
+          "name": "ZkJFE0FLKBtrW1Aw_feature-image-3.svg",
+          "filePath": "../public/plasmic/blank_website/images/zkJfe0FlkBtrW1AwFeatureImage3Svg.svg"
+        },
+        {
+          "id": "vQwJ4qK8PHgZ",
+          "name": "Vector 114",
+          "filePath": "../public/plasmic/blank_website/images/vector114.svg"
+        },
+        {
+          "id": "C5qwYBA4KuPf",
+          "name": "Vector 115",
+          "filePath": "../public/plasmic/blank_website/images/vector115.svg"
+        },
+        {
+          "id": "9_CAU1bRpJ6O",
+          "name": "Vector 116",
+          "filePath": "../public/plasmic/blank_website/images/vector116.svg"
+        },
+        {
+          "id": "SUd4XKFY1ZYj",
+          "name": "Vector 117",
+          "filePath": "../public/plasmic/blank_website/images/vector117.svg"
+        },
+        {
+          "id": "YjKVBOFmkTf9",
+          "name": "Vector 118",
+          "filePath": "../public/plasmic/blank_website/images/vector118.svg"
+        },
+        {
+          "id": "sk1k_io33oZX",
+          "name": "Vector 119",
+          "filePath": "../public/plasmic/blank_website/images/vector119.svg"
+        },
+        {
+          "id": "BzGMXixB_T-9",
+          "name": "Vector 120",
+          "filePath": "../public/plasmic/blank_website/images/vector120.svg"
+        },
+        {
+          "id": "anEbEFyBgEKe",
+          "name": "Vector 121",
+          "filePath": "../public/plasmic/blank_website/images/vector121.svg"
+        },
+        {
+          "id": "B26TRdRqPBJ9",
+          "name": "Vector 122",
+          "filePath": "../public/plasmic/blank_website/images/vector122.svg"
+        },
+        {
+          "id": "LqFSA0T_xpkC",
+          "name": "Vector 123",
+          "filePath": "../public/plasmic/blank_website/images/vector123.svg"
+        },
+        {
+          "id": "TvCXIKM6ZIMk",
+          "name": "Vector 124",
+          "filePath": "../public/plasmic/blank_website/images/vector124.svg"
+        },
+        {
+          "id": "Xk_zpeZ1Yyz5",
+          "name": "Vector 125",
+          "filePath": "../public/plasmic/blank_website/images/vector125.svg"
+        },
+        {
+          "id": "KUtLMWrZAcak",
+          "name": "Vector 126",
+          "filePath": "../public/plasmic/blank_website/images/vector126.svg"
+        },
+        {
+          "id": "zxYWH30gruwd",
+          "name": "Vector 127",
+          "filePath": "../public/plasmic/blank_website/images/vector127.svg"
+        },
+        {
+          "id": "xLkIV2vaVoly",
+          "name": "Vector 128",
+          "filePath": "../public/plasmic/blank_website/images/vector128.svg"
+        },
+        {
+          "id": "zjRwiV75hhCH",
+          "name": "Vector 129",
+          "filePath": "../public/plasmic/blank_website/images/vector129.svg"
+        },
+        {
+          "id": "x2coW8jzDcWk",
+          "name": "Vector 130",
+          "filePath": "../public/plasmic/blank_website/images/vector130.svg"
+        },
+        {
+          "id": "HrnQVSsU4NGh",
+          "name": "Vector 131",
+          "filePath": "../public/plasmic/blank_website/images/vector131.svg"
+        },
+        {
+          "id": "ClhfwRNwYt3N",
+          "name": "Vector 132",
+          "filePath": "../public/plasmic/blank_website/images/vector132.svg"
+        },
+        {
+          "id": "JFYv66CNFeI1",
+          "name": "Vector 133",
+          "filePath": "../public/plasmic/blank_website/images/vector133.svg"
+        },
+        {
+          "id": "LumNI90PUEs0",
+          "name": "Vector 134",
+          "filePath": "../public/plasmic/blank_website/images/vector134.svg"
+        },
+        {
+          "id": "FL4C5KxHjZCm",
+          "name": "Vector 135",
+          "filePath": "../public/plasmic/blank_website/images/vector135.svg"
+        },
+        {
+          "id": "TaK0nIB8c42s",
+          "name": "Vector 136",
+          "filePath": "../public/plasmic/blank_website/images/vector136.svg"
+        },
+        {
+          "id": "lZyDf4J_He82",
+          "name": "Vector 137",
+          "filePath": "../public/plasmic/blank_website/images/vector137.svg"
+        },
+        {
+          "id": "PM5h1xNchKyE",
+          "name": "Vector 138",
+          "filePath": "../public/plasmic/blank_website/images/vector138.svg"
+        },
+        {
+          "id": "-wMocAuEO3n-",
+          "name": "Vector 139",
+          "filePath": "../public/plasmic/blank_website/images/vector139.svg"
+        },
+        {
+          "id": "ectBJKIeIRwq",
+          "name": "Vector 140",
+          "filePath": "../public/plasmic/blank_website/images/vector140.svg"
+        },
+        {
+          "id": "hefB97y6fyd4",
+          "name": "Vector 141",
+          "filePath": "../public/plasmic/blank_website/images/vector141.svg"
+        },
+        {
+          "id": "dWcx4Qux0n0e",
+          "name": "Vector 142",
+          "filePath": "../public/plasmic/blank_website/images/vector142.svg"
+        },
+        {
+          "id": "MIypxe4RaVns",
+          "name": "Vector 143",
+          "filePath": "../public/plasmic/blank_website/images/vector143.svg"
+        },
+        {
+          "id": "m2q0t69zQb1S",
+          "name": "Vector 144",
+          "filePath": "../public/plasmic/blank_website/images/vector144.svg"
+        },
+        {
+          "id": "jLf5IZPMyScy",
+          "name": "Vector 145",
+          "filePath": "../public/plasmic/blank_website/images/vector145.svg"
+        },
+        {
+          "id": "jpjygjjt9Be-",
+          "name": "Vector 146",
+          "filePath": "../public/plasmic/blank_website/images/vector146.svg"
+        },
+        {
+          "id": "O13IRCzCwW-J",
+          "name": "Vector 147",
+          "filePath": "../public/plasmic/blank_website/images/vector147.svg"
+        },
+        {
+          "id": "ZLiASDPjC9Ex",
+          "name": "Vector 150",
+          "filePath": "../public/plasmic/blank_website/images/vector150.svg"
+        },
+        {
+          "id": "k0P19YcR0piK",
+          "name": "Vector 151",
+          "filePath": "../public/plasmic/blank_website/images/vector151.svg"
+        },
+        {
+          "id": "xsJcxt8Lnkbn",
+          "name": "Vector 152",
+          "filePath": "../public/plasmic/blank_website/images/vector152.svg"
+        },
+        {
+          "id": "Jya5LXRU6aIm",
+          "name": "Vector 153",
+          "filePath": "../public/plasmic/blank_website/images/vector153.svg"
+        },
+        {
+          "id": "gm6-XoVXgnpp",
+          "name": "Vector 154",
+          "filePath": "../public/plasmic/blank_website/images/vector154.svg"
+        },
+        {
+          "id": "EMrjzjbKMbUD",
+          "name": "Vector 155",
+          "filePath": "../public/plasmic/blank_website/images/vector155.svg"
+        },
+        {
+          "id": "vgeCs35rMZlm",
+          "name": "Vector 156",
+          "filePath": "../public/plasmic/blank_website/images/vector156.svg"
+        },
+        {
+          "id": "hbCywUfzJb-G",
+          "name": "Vector 157",
+          "filePath": "../public/plasmic/blank_website/images/vector157.svg"
+        },
+        {
+          "id": "WVVUpcIeNNGY",
+          "name": "Vector 158",
+          "filePath": "../public/plasmic/blank_website/images/vector158.svg"
+        },
+        {
+          "id": "XpbwYHBtW70I",
+          "name": "Vector 159",
+          "filePath": "../public/plasmic/blank_website/images/vector159.svg"
+        },
+        {
+          "id": "g0s6Bj9qv5j-",
+          "name": "Vector 160",
+          "filePath": "../public/plasmic/blank_website/images/vector160.svg"
+        },
+        {
+          "id": "Mggyf0uLCCDR",
+          "name": "Vector 161",
+          "filePath": "../public/plasmic/blank_website/images/vector161.svg"
+        },
+        {
+          "id": "xKh5cmgu3Ts9",
+          "name": "Vector 162",
+          "filePath": "../public/plasmic/blank_website/images/vector162.svg"
+        },
+        {
+          "id": "h_vPS9dD9EMV",
+          "name": "Vector 163",
+          "filePath": "../public/plasmic/blank_website/images/vector163.svg"
+        },
+        {
+          "id": "TVo0izF8o8oI",
+          "name": "Vector 164",
+          "filePath": "../public/plasmic/blank_website/images/vector164.svg"
+        },
+        {
+          "id": "QUU6teyQllFA",
+          "name": "Vector 165",
+          "filePath": "../public/plasmic/blank_website/images/vector165.svg"
+        },
+        {
+          "id": "fBlEQdXrUpRE",
+          "name": "Vector 166",
+          "filePath": "../public/plasmic/blank_website/images/vector166.svg"
+        },
+        {
+          "id": "Uow6RFC4z11Z",
+          "name": "Vector 167",
+          "filePath": "../public/plasmic/blank_website/images/vector167.svg"
+        },
+        {
+          "id": "obAoL8dgKBFS",
+          "name": "Vector 168",
+          "filePath": "../public/plasmic/blank_website/images/vector168.svg"
+        },
+        {
+          "id": "eAuZ0Jl7SNml",
+          "name": "Vector 169",
+          "filePath": "../public/plasmic/blank_website/images/vector169.svg"
+        },
+        {
+          "id": "aa2ocwTWmEKf",
+          "name": "Vector 170",
+          "filePath": "../public/plasmic/blank_website/images/vector170.svg"
+        },
+        {
+          "id": "RYKgSuoRHEIQ",
+          "name": "Vector 171",
+          "filePath": "../public/plasmic/blank_website/images/vector171.svg"
+        },
+        {
+          "id": "77Q75LJX0SDp",
+          "name": "Vector 172",
+          "filePath": "../public/plasmic/blank_website/images/vector172.svg"
+        },
+        {
+          "id": "mu6p9gaQ9DY7",
+          "name": "Vector 173",
+          "filePath": "../public/plasmic/blank_website/images/vector173.svg"
+        },
+        {
+          "id": "RUR054Z0nFbr",
+          "name": "Vector 174",
+          "filePath": "../public/plasmic/blank_website/images/vector174.svg"
+        },
+        {
+          "id": "Rgh5JcOIrcTX",
+          "name": "Vector 175",
+          "filePath": "../public/plasmic/blank_website/images/vector175.svg"
+        },
+        {
+          "id": "xpqSYo5sDDsd",
+          "name": "Vector 176",
+          "filePath": "../public/plasmic/blank_website/images/vector176.svg"
+        },
+        {
+          "id": "-AF1A9A_Ym0i",
+          "name": "Vector 177",
+          "filePath": "../public/plasmic/blank_website/images/vector177.svg"
+        },
+        {
+          "id": "MboDCYvGmQxw",
+          "name": "Vector 178",
+          "filePath": "../public/plasmic/blank_website/images/vector178.svg"
+        },
+        {
+          "id": "k3wlf3K43TLL",
+          "name": "Vector 179",
+          "filePath": "../public/plasmic/blank_website/images/vector179.svg"
+        },
+        {
+          "id": "f3zQWmV54IhP",
+          "name": "Vector 180",
+          "filePath": "../public/plasmic/blank_website/images/vector180.svg"
+        },
+        {
+          "id": "yMSGUnvjRS98",
+          "name": "Vector 181",
+          "filePath": "../public/plasmic/blank_website/images/vector181.svg"
+        },
+        {
+          "id": "FsHyKGZMg8pN",
+          "name": "Vector 182",
+          "filePath": "../public/plasmic/blank_website/images/vector182.svg"
+        },
+        {
+          "id": "X-mzhYsuq3O4",
+          "name": "Vector 183",
+          "filePath": "../public/plasmic/blank_website/images/vector183.svg"
+        },
+        {
+          "id": "qKEsl8HgaavO",
+          "name": "Vector 184",
+          "filePath": "../public/plasmic/blank_website/images/vector184.svg"
+        },
+        {
+          "id": "2ID7MGW0dp4q",
+          "name": "Vector 185",
+          "filePath": "../public/plasmic/blank_website/images/vector185.svg"
+        },
+        {
+          "id": "HmWAkeg3bXya",
+          "name": "Vector 186",
+          "filePath": "../public/plasmic/blank_website/images/vector186.svg"
+        },
+        {
+          "id": "WDH1jlKXiLJI",
+          "name": "Vector 187",
+          "filePath": "../public/plasmic/blank_website/images/vector187.svg"
+        },
+        {
+          "id": "UzH5p69FOs7E",
+          "name": "Vector 188",
+          "filePath": "../public/plasmic/blank_website/images/vector188.svg"
+        },
+        {
+          "id": "uj9_8l0vKKjF",
+          "name": "Vector 189",
+          "filePath": "../public/plasmic/blank_website/images/vector189.svg"
+        },
+        {
+          "id": "LNpGvOfrP5dT",
+          "name": "Vector 190",
+          "filePath": "../public/plasmic/blank_website/images/vector190.svg"
+        },
+        {
+          "id": "8Fq170uwbtOh",
+          "name": "Vector 191",
+          "filePath": "../public/plasmic/blank_website/images/vector191.svg"
+        },
+        {
+          "id": "DPQY-bxdDpFz",
+          "name": "Vector 192",
+          "filePath": "../public/plasmic/blank_website/images/vector192.svg"
+        },
+        {
+          "id": "-Lwo6CReRuHY",
+          "name": "Vector 193",
+          "filePath": "../public/plasmic/blank_website/images/vector193.svg"
+        },
+        {
+          "id": "3xx2ZPbRrgpF",
+          "name": "Vector 194",
+          "filePath": "../public/plasmic/blank_website/images/vector194.svg"
+        },
+        {
+          "id": "xFoOUiZfSMXs",
+          "name": "Vector 195",
+          "filePath": "../public/plasmic/blank_website/images/vector195.svg"
+        },
+        {
+          "id": "mxexMq5KZh1w",
+          "name": "Vector 196",
+          "filePath": "../public/plasmic/blank_website/images/vector196.svg"
+        },
+        {
+          "id": "5QwtnWgZDWzb",
+          "name": "Vector 197",
+          "filePath": "../public/plasmic/blank_website/images/vector197.svg"
+        },
+        {
+          "id": "2_BbipZOh-f0",
+          "name": "Vector 198",
+          "filePath": "../public/plasmic/blank_website/images/vector198.svg"
+        },
+        {
+          "id": "NhmkM9hxtOuO",
+          "name": "Vector 199",
+          "filePath": "../public/plasmic/blank_website/images/vector199.svg"
+        },
+        {
+          "id": "bCjUYmqY-gtu",
+          "name": "Vector 200",
+          "filePath": "../public/plasmic/blank_website/images/vector200.svg"
+        },
+        {
+          "id": "Ackm7Tpyybee",
+          "name": "Vector 201",
+          "filePath": "../public/plasmic/blank_website/images/vector201.svg"
+        },
+        {
+          "id": "XbWb5wReWddK",
+          "name": "Vector 202",
+          "filePath": "../public/plasmic/blank_website/images/vector202.svg"
+        },
+        {
+          "id": "CxngcOXeRG7i",
+          "name": "Vector 203",
+          "filePath": "../public/plasmic/blank_website/images/vector203.svg"
+        },
+        {
+          "id": "1_7aVzUKUWdD",
+          "name": "Vector 204",
+          "filePath": "../public/plasmic/blank_website/images/vector204.svg"
+        },
+        {
+          "id": "1mUgrCh5GkSS",
+          "name": "Vector 205",
+          "filePath": "../public/plasmic/blank_website/images/vector205.svg"
+        },
+        {
+          "id": "U7oaIlCs6zuD",
+          "name": "Vector 206",
+          "filePath": "../public/plasmic/blank_website/images/vector206.svg"
+        },
+        {
+          "id": "x9UwRsoPYt_J",
+          "name": "Vector 207",
+          "filePath": "../public/plasmic/blank_website/images/vector207.svg"
+        },
+        {
+          "id": "ksNDyEMZ17r0",
+          "name": "Vector 208",
+          "filePath": "../public/plasmic/blank_website/images/vector208.svg"
+        },
+        {
+          "id": "OJj8M8pPzWNc",
+          "name": "Vector 209",
+          "filePath": "../public/plasmic/blank_website/images/vector209.svg"
+        },
+        {
+          "id": "ygO8h81D8rCo",
+          "name": "Vector 210",
+          "filePath": "../public/plasmic/blank_website/images/vector210.svg"
+        },
+        {
+          "id": "c5k6f2W_1_zr",
+          "name": "Vector 211",
+          "filePath": "../public/plasmic/blank_website/images/vector211.svg"
+        },
+        {
+          "id": "DEGiGZe4r4Nl",
+          "name": "Vector 212",
+          "filePath": "../public/plasmic/blank_website/images/vector212.svg"
+        },
+        {
+          "id": "iQiwcFVyw0Pg",
+          "name": "Vector 213",
+          "filePath": "../public/plasmic/blank_website/images/vector213.svg"
+        },
+        {
+          "id": "72-9QcTRx_Df",
+          "name": "Vector 214",
+          "filePath": "../public/plasmic/blank_website/images/vector214.svg"
+        },
+        {
+          "id": "jlhH9Y7m8O1L",
+          "name": "Vector 215",
+          "filePath": "../public/plasmic/blank_website/images/vector215.svg"
+        },
+        {
+          "id": "BtkVqZg_p1LJ",
+          "name": "Vector 216",
+          "filePath": "../public/plasmic/blank_website/images/vector216.svg"
+        },
+        {
+          "id": "010xkMUlFRCE",
+          "name": "Vector 217",
+          "filePath": "../public/plasmic/blank_website/images/vector217.svg"
+        },
+        {
+          "id": "pE_XAQ8z4uCt",
+          "name": "Vector 218",
+          "filePath": "../public/plasmic/blank_website/images/vector218.svg"
+        },
+        {
+          "id": "fpqcfGAEwDxS",
+          "name": "Vector 219",
+          "filePath": "../public/plasmic/blank_website/images/vector219.svg"
+        },
+        {
+          "id": "F_Kx2JX9AjwO",
+          "name": "Vector 220",
+          "filePath": "../public/plasmic/blank_website/images/vector220.svg"
+        },
+        {
+          "id": "dMjYsnZjYRg3",
+          "name": "Vector 221",
+          "filePath": "../public/plasmic/blank_website/images/vector221.svg"
+        },
+        {
+          "id": "dJC3yUAhywZI",
+          "name": "Vector 222",
+          "filePath": "../public/plasmic/blank_website/images/vector222.svg"
+        },
+        {
+          "id": "M0y36lP9MCkT",
+          "name": "Vector 223",
+          "filePath": "../public/plasmic/blank_website/images/vector223.svg"
+        },
+        {
+          "id": "FTdNkDp2ZuvT",
+          "name": "Vector 224",
+          "filePath": "../public/plasmic/blank_website/images/vector224.svg"
+        },
+        {
+          "id": "FC3plNffVq2j",
+          "name": "Vector 225",
+          "filePath": "../public/plasmic/blank_website/images/vector225.svg"
+        },
+        {
+          "id": "iNhuFLV75hTY",
+          "name": "Vector 226",
+          "filePath": "../public/plasmic/blank_website/images/vector226.svg"
+        },
+        {
+          "id": "963bVvkNN14Q",
+          "name": "Vector 227",
+          "filePath": "../public/plasmic/blank_website/images/vector227.svg"
+        },
+        {
+          "id": "q65w47rsQpMS",
+          "name": "Vector 228",
+          "filePath": "../public/plasmic/blank_website/images/vector228.svg"
+        },
+        {
+          "id": "cLQ2h-vwi_ER",
+          "name": "Vector 229",
+          "filePath": "../public/plasmic/blank_website/images/vector229.svg"
+        },
+        {
+          "id": "6HH69XpONpyN",
+          "name": "Vector 230",
+          "filePath": "../public/plasmic/blank_website/images/vector230.svg"
+        },
+        {
+          "id": "wRzHF_x9JDcm",
+          "name": "Vector 231",
+          "filePath": "../public/plasmic/blank_website/images/vector231.svg"
+        },
+        {
+          "id": "5ahLPnEdPdnT",
+          "name": "Vector 232",
+          "filePath": "../public/plasmic/blank_website/images/vector232.svg"
+        },
+        {
+          "id": "px4sj1sMl9-D",
+          "name": "Vector 233",
+          "filePath": "../public/plasmic/blank_website/images/vector233.svg"
+        },
+        {
+          "id": "tht6oVl7LUGW",
+          "name": "Vector 234",
+          "filePath": "../public/plasmic/blank_website/images/vector234.svg"
+        },
+        {
+          "id": "V7R3DqU1JKoU",
+          "name": "Vector 235",
+          "filePath": "../public/plasmic/blank_website/images/vector235.svg"
+        },
+        {
+          "id": "WKVkH2xLeHs5",
+          "name": "Vector 236",
+          "filePath": "../public/plasmic/blank_website/images/vector236.svg"
+        },
+        {
+          "id": "EoezTsopCzmK",
+          "name": "Vector 237",
+          "filePath": "../public/plasmic/blank_website/images/vector237.svg"
+        },
+        {
+          "id": "atc6zxYF8yFi",
+          "name": "Vector 238",
+          "filePath": "../public/plasmic/blank_website/images/vector238.svg"
+        },
+        {
+          "id": "h-1rr0PtfnG8",
+          "name": "Vector 239",
+          "filePath": "../public/plasmic/blank_website/images/vector239.svg"
+        },
+        {
+          "id": "kmJ4CXyeXhJp",
+          "name": "Vector 240",
+          "filePath": "../public/plasmic/blank_website/images/vector240.svg"
+        },
+        {
+          "id": "tnq4o-vUaH5S",
+          "name": "Vector 241",
+          "filePath": "../public/plasmic/blank_website/images/vector241.svg"
+        },
+        {
+          "id": "qSuSiHGJCHQo",
+          "name": "Vector 242",
+          "filePath": "../public/plasmic/blank_website/images/vector242.svg"
+        },
+        {
+          "id": "Z6spz32w4iLZ",
+          "name": "Vector 243",
+          "filePath": "../public/plasmic/blank_website/images/vector243.svg"
+        },
+        {
+          "id": "r3Zlt2MlErj5",
+          "name": "Vector 244",
+          "filePath": "../public/plasmic/blank_website/images/vector244.svg"
+        },
+        {
+          "id": "BYqonSpfPV3G",
+          "name": "Vector 245",
+          "filePath": "../public/plasmic/blank_website/images/vector245.svg"
+        },
+        {
+          "id": "mjOcLtRflQkf",
+          "name": "Vector 246",
+          "filePath": "../public/plasmic/blank_website/images/vector246.svg"
+        },
+        {
+          "id": "NEhDMinoN0YJ",
+          "name": "Vector 247",
+          "filePath": "../public/plasmic/blank_website/images/vector247.svg"
+        },
+        {
+          "id": "mDJJxsO0PVN9",
+          "name": "Vector 248",
+          "filePath": "../public/plasmic/blank_website/images/vector248.svg"
+        },
+        {
+          "id": "TOpk3iD2FCnK",
+          "name": "Vector 249",
+          "filePath": "../public/plasmic/blank_website/images/vector249.svg"
+        },
+        {
+          "id": "dJBsI95Uk524",
+          "name": "Vector 250",
+          "filePath": "../public/plasmic/blank_website/images/vector250.svg"
+        },
+        {
+          "id": "ZSPbnedA9aKi",
+          "name": "Vector 251",
+          "filePath": "../public/plasmic/blank_website/images/vector251.svg"
+        },
+        {
+          "id": "lYC3Sj2-N0mP",
+          "name": "Vector 252",
+          "filePath": "../public/plasmic/blank_website/images/vector252.svg"
+        },
+        {
+          "id": "JICVfqfFe3UN",
+          "name": "Vector 253",
+          "filePath": "../public/plasmic/blank_website/images/vector253.svg"
+        },
+        {
+          "id": "dKq4SWb4-tvr",
+          "name": "Vector 254",
+          "filePath": "../public/plasmic/blank_website/images/vector254.svg"
+        },
+        {
+          "id": "LUAU2qqTkLVM",
+          "name": "Vector 255",
+          "filePath": "../public/plasmic/blank_website/images/vector255.svg"
+        },
+        {
+          "id": "cCCfTfRqa1yU",
+          "name": "Vector 256",
+          "filePath": "../public/plasmic/blank_website/images/vector256.svg"
+        },
+        {
+          "id": "OfVoiqGLpjC5",
+          "name": "Vector 257",
+          "filePath": "../public/plasmic/blank_website/images/vector257.svg"
+        },
+        {
+          "id": "e7OybONyKFIq",
+          "name": "Vector 258",
+          "filePath": "../public/plasmic/blank_website/images/vector258.svg"
+        },
+        {
+          "id": "c__haDRO5RnR",
+          "name": "Vector 259",
+          "filePath": "../public/plasmic/blank_website/images/vector259.svg"
+        },
+        {
+          "id": "2Tn-hQuYtnjS",
+          "name": "Vector 260",
+          "filePath": "../public/plasmic/blank_website/images/vector260.svg"
+        },
+        {
+          "id": "HU5lfbG9qx1I",
+          "name": "Vector 261",
+          "filePath": "../public/plasmic/blank_website/images/vector261.svg"
+        },
+        {
+          "id": "4au0ttH_dm4_",
+          "name": "Vector 262",
+          "filePath": "../public/plasmic/blank_website/images/vector262.svg"
+        },
+        {
+          "id": "XQY2QnjhOycv",
+          "name": "Vector 263",
+          "filePath": "../public/plasmic/blank_website/images/vector263.svg"
+        },
+        {
+          "id": "7ejgy3Y0zCzY",
+          "name": "Vector 264",
+          "filePath": "../public/plasmic/blank_website/images/vector264.svg"
+        },
+        {
+          "id": "oxAduwr0Czgx",
+          "name": "Vector 265",
+          "filePath": "../public/plasmic/blank_website/images/vector265.svg"
+        },
+        {
+          "id": "dRHkPhfABJtj",
+          "name": "Vector 266",
+          "filePath": "../public/plasmic/blank_website/images/vector266.svg"
+        },
+        {
+          "id": "ZR4iL0QseNCH",
+          "name": "Vector 267",
+          "filePath": "../public/plasmic/blank_website/images/vector267.svg"
+        },
+        {
+          "id": "4UGveDt3TxlP",
+          "name": "Vector 268",
+          "filePath": "../public/plasmic/blank_website/images/vector268.svg"
+        },
+        {
+          "id": "LAarWew7alR5",
+          "name": "Vector 269",
+          "filePath": "../public/plasmic/blank_website/images/vector269.svg"
+        },
+        {
+          "id": "hsdFC2eKddqs",
+          "name": "Vector 270",
+          "filePath": "../public/plasmic/blank_website/images/vector270.svg"
+        },
+        {
+          "id": "JMURPdbRmVdF",
+          "name": "Vector 271",
+          "filePath": "../public/plasmic/blank_website/images/vector271.svg"
+        },
+        {
+          "id": "ndbynYNQahg5",
+          "name": "Vector 272",
+          "filePath": "../public/plasmic/blank_website/images/vector272.svg"
+        },
+        {
+          "id": "dkiqLDXuv49O",
+          "name": "Vector 273",
+          "filePath": "../public/plasmic/blank_website/images/vector273.svg"
+        },
+        {
+          "id": "exCZL_TfMF8E",
+          "name": "Vector 274",
+          "filePath": "../public/plasmic/blank_website/images/vector274.svg"
+        },
+        {
+          "id": "8_ttVF-lnwf7",
+          "name": "Vector 275",
+          "filePath": "../public/plasmic/blank_website/images/vector275.svg"
+        },
+        {
+          "id": "PmFkbCuaAFUU",
+          "name": "Vector 276",
+          "filePath": "../public/plasmic/blank_website/images/vector276.svg"
+        },
+        {
+          "id": "FQwdCzoozuLZ",
+          "name": "Vector 277",
+          "filePath": "../public/plasmic/blank_website/images/vector277.svg"
+        },
+        {
+          "id": "ApOfahE16I1R",
+          "name": "Vector 278",
+          "filePath": "../public/plasmic/blank_website/images/vector278.svg"
+        },
+        {
+          "id": "Qy9ef3ems-Zf",
+          "name": "Vector 279",
+          "filePath": "../public/plasmic/blank_website/images/vector279.svg"
+        },
+        {
+          "id": "FodZkg2nFelf",
+          "name": "Vector 280",
+          "filePath": "../public/plasmic/blank_website/images/vector280.svg"
+        },
+        {
+          "id": "JSkQydiEzdq7",
+          "name": "Vector 281",
+          "filePath": "../public/plasmic/blank_website/images/vector281.svg"
+        },
+        {
+          "id": "8S-RNCgUKFiU",
+          "name": "Vector 282",
+          "filePath": "../public/plasmic/blank_website/images/vector282.svg"
+        },
+        {
+          "id": "1a0QQx86Dwc9",
+          "name": "Vector 283",
+          "filePath": "../public/plasmic/blank_website/images/vector283.svg"
+        },
+        {
+          "id": "34EynIxqv-0l",
+          "name": "Vector 284",
+          "filePath": "../public/plasmic/blank_website/images/vector284.svg"
+        },
+        {
+          "id": "Suj5usZ09ocK",
+          "name": "Vector 285",
+          "filePath": "../public/plasmic/blank_website/images/vector285.svg"
+        },
+        {
+          "id": "70u3RD-xYChx",
+          "name": "Vector 286",
+          "filePath": "../public/plasmic/blank_website/images/vector286.svg"
+        },
+        {
+          "id": "vwSAfz1VsIK1",
+          "name": "Vector 287",
+          "filePath": "../public/plasmic/blank_website/images/vector287.svg"
+        },
+        {
+          "id": "hDFY2D-euy7V",
+          "name": "Vector 288",
+          "filePath": "../public/plasmic/blank_website/images/vector288.svg"
+        },
+        {
+          "id": "ubghuDUvBeWU",
+          "name": "Vector 289",
+          "filePath": "../public/plasmic/blank_website/images/vector289.svg"
+        },
+        {
+          "id": "6XdBditAPDg_",
+          "name": "Vector 290",
+          "filePath": "../public/plasmic/blank_website/images/vector290.svg"
+        },
+        {
+          "id": "_O4mHOaSSgJg",
+          "name": "Vector 291",
+          "filePath": "../public/plasmic/blank_website/images/vector291.svg"
+        },
+        {
+          "id": "aSutSTNQ4MD7",
+          "name": "Vector 292",
+          "filePath": "../public/plasmic/blank_website/images/vector292.svg"
+        },
+        {
+          "id": "8py6yDFjdS5z",
+          "name": "Vector 293",
+          "filePath": "../public/plasmic/blank_website/images/vector293.svg"
+        },
+        {
+          "id": "MRb-v_iX48Ii",
+          "name": "Vector 294",
+          "filePath": "../public/plasmic/blank_website/images/vector294.svg"
+        },
+        {
+          "id": "KWe0EqVsEM8Q",
+          "name": "Vector 295",
+          "filePath": "../public/plasmic/blank_website/images/vector295.svg"
+        },
+        {
+          "id": "gxvlo9ftM5SE",
+          "name": "Vector 296",
+          "filePath": "../public/plasmic/blank_website/images/vector296.svg"
+        },
+        {
+          "id": "Nz0keNWDuVC3",
+          "name": "Vector 297",
+          "filePath": "../public/plasmic/blank_website/images/vector297.svg"
+        },
+        {
+          "id": "YlmQsb2uyILW",
+          "name": "Vector 298",
+          "filePath": "../public/plasmic/blank_website/images/vector298.svg"
+        },
+        {
+          "id": "_guGtaTllSlr",
+          "name": "Vector 299",
+          "filePath": "../public/plasmic/blank_website/images/vector299.svg"
+        },
+        {
+          "id": "8taN5maKM5CQ",
+          "name": "Vector 300",
+          "filePath": "../public/plasmic/blank_website/images/vector300.svg"
+        },
+        {
+          "id": "m43zjW-p1Gz_",
+          "name": "Vector 301",
+          "filePath": "../public/plasmic/blank_website/images/vector301.svg"
+        },
+        {
+          "id": "CSmCRoE3AiIz",
+          "name": "Vector 302",
+          "filePath": "../public/plasmic/blank_website/images/vector302.svg"
+        },
+        {
+          "id": "hLJwXw0fqZYF",
+          "name": "Vector 303",
+          "filePath": "../public/plasmic/blank_website/images/vector303.svg"
+        },
+        {
+          "id": "uRF_kJwiafes",
+          "name": "Vector 304",
+          "filePath": "../public/plasmic/blank_website/images/vector304.svg"
+        },
+        {
+          "id": "EM40iTz9tE8U",
+          "name": "Vector 305",
+          "filePath": "../public/plasmic/blank_website/images/vector305.svg"
+        },
+        {
+          "id": "gVb63vHa5kPg",
+          "name": "Vector 306",
+          "filePath": "../public/plasmic/blank_website/images/vector306.svg"
+        },
+        {
+          "id": "gHykrnbBb5tA",
+          "name": "Vector 307",
+          "filePath": "../public/plasmic/blank_website/images/vector307.svg"
+        },
+        {
+          "id": "vbgXYQvHMDu4",
+          "name": "Vector 308",
+          "filePath": "../public/plasmic/blank_website/images/vector308.svg"
+        },
+        {
+          "id": "eN-ZxJphPdgn",
+          "name": "Vector 309",
+          "filePath": "../public/plasmic/blank_website/images/vector309.svg"
+        },
+        {
+          "id": "5QGsLeL0Hu5s",
+          "name": "Vector 310",
+          "filePath": "../public/plasmic/blank_website/images/vector310.svg"
+        },
+        {
+          "id": "EHE9GqTtn7Jv",
+          "name": "Vector 311",
+          "filePath": "../public/plasmic/blank_website/images/vector311.svg"
+        },
+        {
+          "id": "80OoWA5Jzq19",
+          "name": "Vector 312",
+          "filePath": "../public/plasmic/blank_website/images/vector312.svg"
+        },
+        {
+          "id": "osQ5Grr8aHsJ",
+          "name": "Vector 313",
+          "filePath": "../public/plasmic/blank_website/images/vector313.svg"
+        },
+        {
+          "id": "i7i80FgsjaR1",
+          "name": "Vector 314",
+          "filePath": "../public/plasmic/blank_website/images/vector314.svg"
+        },
+        {
+          "id": "YnhbG94rhwsS",
+          "name": "Vector 315",
+          "filePath": "../public/plasmic/blank_website/images/vector315.svg"
+        },
+        {
+          "id": "rZERcbLPFhfB",
+          "name": "Vector 316",
+          "filePath": "../public/plasmic/blank_website/images/vector316.svg"
+        },
+        {
+          "id": "vu0fPkXDL65q",
+          "name": "Vector 317",
+          "filePath": "../public/plasmic/blank_website/images/vector317.svg"
+        },
+        {
+          "id": "G613XORZn7X7",
+          "name": "Group 19",
+          "filePath": "../public/plasmic/blank_website/images/group19.svg"
+        },
+        {
+          "id": "W0-LvoF0VsI0",
+          "name": "Group 20",
+          "filePath": "../public/plasmic/blank_website/images/group20.svg"
+        },
+        {
+          "id": "JLqdjmumzcy6",
+          "name": "Group 21",
+          "filePath": "../public/plasmic/blank_website/images/group21.svg"
+        }
+      ],
+      "indirect": false,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/blank_website/PlasmicStyleTokensProvider.jsx",
+      "projectModuleFilePath": "plasmic/blank_website/plasmic.jsx",
+      "codeComponents": [
+        {
+          "id": "2_TeTafSsSYX",
+          "name": "PlasmicHead",
+          "displayName": "hostless-plasmic-head",
+          "componentImportPath": "@plasmicapp/react-web"
+        },
+        {
+          "id": "36BpJZIV2xhz",
+          "name": "Fetcher",
+          "displayName": "plasmic-data-source-fetcher",
+          "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        }
+      ],
+      "customFunctions": []
+    }
+  ],
+  "globalVariants": {
+    "variantGroups": [
+      {
+        "id": "kWfGppERU32V",
+        "name": "Screen",
+        "projectId": "aGKPWXoR6xAh6fAnMw1ZZe",
+        "contextFilePath": "plasmic/blank_website/PlasmicGlobalVariant__Screen.jsx"
+      }
+    ]
+  },
+  "wrapPagesWithGlobalContexts": true,
+  "preserveJsImportExtensions": false,
+  "nextjsConfig": {
+    "pagesDir": "../pages"
+  },
+  "cliVersion": "0.1.348",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.348/dist/plasmic.schema.json"
+}
